@@ -1,0 +1,186 @@
+/* responsive.css – Ultra‑responsive styles for all devices */
+
+/* ===== Breakpoints ===== */
+/* Large screens (desktops, 1200px+) – base styles handle these */
+/* Tablets landscape (1024px - 1199px) */
+@media (max-width: 1199px) {
+    .container {
+        max-width: 960px;
+    }
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tablets portrait (768px - 1023px) */
+@media (max-width: 1023px) {
+    .container {
+        max-width: 720px;
+        padding: 0 20px;
+    }
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    .about-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .about-image {
+        max-width: 450px;
+        margin: 0 auto;
+    }
+    .section-spacing {
+        padding: 60px 0;
+    }
+    .section-title {
+        margin-bottom: 40px;
+    }
+}
+
+/* Mobile landscape (576px - 767px) */
+@media (max-width: 767px) {
+    .header-container {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .site-logo {
+        font-size: 1.8rem;
+    }
+    .hamburger {
+        display: flex;
+        order: 2;
+    }
+    .main-nav {
+        order: 3;
+        flex-basis: 100%;
+        display: none;
+    }
+    .main-nav.open {
+        display: block;
+    }
+    .main-nav ul {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 0 5px;
+        border-top: 1px solid var(--border-color);
+    }
+    .main-nav a {
+        font-size: 1.1rem;
+        padding: 10px 0;
+        display: block;
+    }
+    .theme-toggle-btn {
+        order: 1;
+        margin-left: auto;
+        font-size: 1.2rem;
+        padding: 4px 10px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    .service-card {
+        padding: 20px 15px;
+    }
+    .service-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .about-text {
+        min-width: auto;
+    }
+    .skills-list {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .contact-form {
+        padding: 30px 20px;
+    }
+    .hero-section {
+        min-height: 70vh;
+        padding: 60px 0;
+    }
+    .hero-section h1 {
+        font-size: 2.8rem;
+    }
+    .section-title {
+        font-size: 2.2rem;
+    }
+}
+
+/* Mobile portrait (375px - 575px) */
+@media (max-width: 575px) {
+    .container {
+        padding: 0 15px;
+    }
+    .site-logo {
+        font-size: 1.5rem;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .service-card {
+        padding: 18px 15px;
+    }
+    .about-text ul {
+        grid-template-columns: 1fr;
+    }
+    .contact-form {
+        padding: 20px 15px;
+    }
+    .contact-form label {
+        font-size: 0.95rem;
+    }
+    .contact-form input,
+    .contact-form textarea {
+        padding: 12px 14px;
+        font-size: 0.95rem;
+    }
+    .btn {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+    .hero-section {
+        min-height: 60vh;
+        padding: 40px 0;
+    }
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+    .hero-section .tagline {
+        font-size: 1rem;
+        margin-bottom: 25px;
+    }
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+    .section-spacing {
+        padding: 40px 0;
+    }
+    .theme-toggle-btn {
+        font-size: 1rem;
+        padding: 2px 8px;
+    }
+}
+
+/* Very small screens (<= 374px) */
+@media (max-width: 374px) {
+    .site-logo {
+        font-size: 1.2rem;
+    }
+    .hero-section h1 {
+        font-size: 1.8rem;
+    }
+    .btn {
+        padding: 10px 16px;
+        font-size: 0.8rem;
+    }
+    .contact-form {
+        padding: 15px 10px;
+    }
+}
